@@ -5,5 +5,3 @@
 * All businesses that process, store, or transmit payment card information are required to comply with the PCI DSS.
 
 * Failure to comply to regulation standards will result in the revocation of PCI, compliance certification
-
-![](file:///D:/Info%20assurance/unnamed.png)
