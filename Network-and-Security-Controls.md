@@ -1,2 +1,2 @@
-[[Vyos]]
-[[configuring SYSlog]]
+* [[Vyos]]
+* [[configuring SYSlog]]
