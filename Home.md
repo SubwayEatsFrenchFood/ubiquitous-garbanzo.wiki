@@ -4,4 +4,4 @@ Welcome to the ubiquitous-garbanzo journal
 * [[Information Assurance]]
 * [[Ethical Hacking & Pen. Testing]]
 * [[Network and Security Controls]]
-* [[Net Forensics&Threat Hunting]]
+* [[Net Forensics & Threat Hunting]]
