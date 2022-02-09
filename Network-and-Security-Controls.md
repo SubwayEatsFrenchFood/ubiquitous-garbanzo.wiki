@@ -2,3 +2,4 @@
 * [[Configuring SYSlog]]
 * [[Configuring SYSlog2]]
 * [[Graylog]]
+* [[Standardizing time]]
