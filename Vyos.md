@@ -8,6 +8,10 @@ VyOS configuration is very similar to Cisco.  Changes are made to the running co
 * Save
 * Exit
 
+## User creation
+* set system login user spencer
+* set system login user spencer level admin
+
 ## Password change
 * Configure
 * Set system login user [username] authentication plaintext-password [password]
