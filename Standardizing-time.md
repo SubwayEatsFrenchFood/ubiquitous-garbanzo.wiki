@@ -1,8 +1,8 @@
 # Changing timezone on rsyslog
 
-Access the rsyslog.conf file, proabably under /etc/rsyslog.conf  
+Access the rsyslog.conf file, probably under /etc/rsyslog.conf  
 in rsyslog.conf look for the lines that say  
-> To enable high percision timestamps, comment out the following  
+> To enable high precision timestamps, comment out the following  
 $ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat  
 
 Both of these lines should be commented out  
