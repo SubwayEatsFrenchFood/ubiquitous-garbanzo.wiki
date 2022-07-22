@@ -25,7 +25,7 @@ Issue tracker
 
 Sudo make install installs in /usr/share/cockpit
 
-### Diagnostic Reports
+## Diagnostic Reports
 
 Collect system configuration and diagnostic information from systems, to help with diagnosing problems.
 
