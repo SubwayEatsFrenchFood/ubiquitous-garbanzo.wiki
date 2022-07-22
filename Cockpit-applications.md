@@ -6,6 +6,8 @@ Package: cockpit-networkmanager
 
 Source: [https://github.com/cockpit-project/cockpit/](https://github.com/cockpit-project/cockpit/)
 
+* [[Installation Process]]
+
 ## Virtual machines
 
 Create, run, and manage virtual machines in your browser.
