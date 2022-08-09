@@ -37,4 +37,13 @@ The services tab gives an alphabetical list of the services currently on your se
 
 ![cockpitaccountsservicesnip](https://user-images.githubusercontent.com/54682406/183766756-9bfb7378-22a8-42c8-9708-a8c55b09f7ef.png)
 
-For example, this is what is shown when selecting the accounts-daemon service. The status and start-up properties are shown near the top also showing how long the service has been active. This screen also shows the path where the service is running from. Additionally, this screen shows which services are required for accounts-daemon to properly function, this tab also shows which services are dependent on accounts-daemon, which services it depends on and any possible conflicts. Each service listed also contains a section for logs dedicated to the operation of the service
+For example, this is what is shown when selecting the accounts-daemon service. The status and start-up properties are shown near the top also showing how long the service has been active. This screen also shows the path where the service is running from. Additionally, this screen shows which services are required for accounts-daemon to properly function, this tab also shows which services are dependent on accounts-daemon, which services it depends on, and any possible conflicts. Each service listed also contains a section for logs dedicated to the operation of the service.
+
+## Applications
+The applications tab may initially appear quite empty and barren of any real options only containing the Storage application, but this tab can become one of the most useful parts of cockpit as it allows you to manage the cockpit addons you install. These add-ons will be covered in a different section of this wiki under the [[Cockpit applications]] page.
+![Applications tab](https://user-images.githubusercontent.com/54682406/183773220-ca7216d9-4f36-449f-a59b-710241d6ca0e.png)
+
+
+## Software Updates
+
+This tab will check for any updates your system has pending. If you’re using an Ubuntu this tab may display “Cannot refresh cache whilst offline” I have an article written up about how to fix this located here [[Ubuntu update issue](https://www.notion.so/Ubuntu-update-issue-821520d9c4cd422b8c86e65a49244eb5)](https://www.notion.so/Ubuntu-update-issue-821520d9c4cd422b8c86e65a49244eb5).
