@@ -23,7 +23,7 @@ Issue tracker
 
 ### Installation
 
-Sudo make install installs in /usr/share/cockpit
+Sudo apt install cockpit-machines
 
 ## Diagnostic Reports
 
