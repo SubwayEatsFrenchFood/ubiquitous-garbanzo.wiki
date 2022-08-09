@@ -5,3 +5,4 @@ Cockpit is an interactive interface to be used by server administrators. It is m
 * [[General Use]]
 * [[Installation process]]
 * [[Cockpit applications]]
+* [[Ubuntu software update error]]
