@@ -1,0 +1,3 @@
+Cockpit gives you the ability to synchronize users across multiple servers giving you easier access to manage your multiple servers. This can be done when connecting to another server through the dashboard screen. I would recommend syncing at least one administrator account if you will be frequently using cockpit as your server manager of choice. Syncing will add the accounts to the new system and will use the same username and password. The synchronized accounts will also carry over all the groups they were a member of making sure accounts will have the same permissions across servers.
+![Syncusers](https://user-images.githubusercontent.com/54682406/184719274-b30a3854-912e-4028-bebd-c4332385feb8.png)
+ 
