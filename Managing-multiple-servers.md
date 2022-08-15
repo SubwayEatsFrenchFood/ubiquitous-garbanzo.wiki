@@ -1,4 +1,3 @@
-# Managing multiple servers
 One of the most useful features of cockpit is its ability to manage multiple servers at once. To do this all that is required is having multiple servers with cockpit installed and are able to communicate with each other. This can be done on the dashboard screen seen below. If the dashboard tab does not appear on your cockpit page you need to install the “cockpit-dashboard” package on your server.
 ![cockpit dashboard screen](https://user-images.githubusercontent.com/54682406/184718588-cca3a04c-841e-425d-abed-232c4b3d13aa.png)
 
