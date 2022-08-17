@@ -19,7 +19,7 @@ Apply system updates
 
 **Package**: cockpit-packagekit
 
-This Application will check for any updates your system has pending. If you’re using an Ubuntu this tab may display “Cannot refresh cache whilst offline” I have an article written up about how to fix this located here [[Ubuntu update issue]]
+This Application will check for any updates your system has pending. If you’re using an Ubuntu this tab may display “Cannot refresh cache whilst offline” I have an article written up about how to fix this located here [[Ubuntu software update error]]
 
 ## Virtual machines
 
